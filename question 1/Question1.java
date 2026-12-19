@@ -1,4 +1,4 @@
-import java.util.Scanner;
+import java.util.*;
 
 class Node {
     int data;
@@ -34,8 +34,7 @@ public class Question1 {
                 tail = newNode;
             }
         }
-
-        // Print the list from head to tail
+        
         Node current = head;
         while (current != null) {
             System.out.print(current.data);
@@ -47,7 +46,6 @@ public class Question1 {
 
         System.out.println();
 
-        // Print the list from tail to head
         current = tail;
         while (current != null) {
             System.out.print(current.data);
