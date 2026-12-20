@@ -70,7 +70,6 @@ public class Question2 {
         int y = sc.nextInt();
 
         insertAtBeginning(x);
-        // Add the second new node at the end.
         insertAtEnd(y);
 
         printForward();
